@@ -1,0 +1,222 @@
+[
+  {
+    "date": "2027-03-26",
+    "match": {
+      "home": "巨人",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202703",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-26",
+    "match": {
+      "home": "DeNA",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-03-26",
+    "match": {
+      "home": "阪神",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "京セラD大阪",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-03-27",
+    "match": {
+      "home": "巨人",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202703",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-27",
+    "match": {
+      "home": "DeNA",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-03-27",
+    "match": {
+      "home": "阪神",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "京セラD大阪",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-03-28",
+    "match": {
+      "home": "巨人",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202703",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-28",
+    "match": {
+      "home": "DeNA",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-03-28",
+    "match": {
+      "home": "阪神",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "京セラD大阪",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-03-30",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-30",
+    "match": {
+      "home": "中日",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-30",
+    "match": {
+      "home": "広島",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-03-31",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-31",
+    "match": {
+      "home": "中日",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=3&year=2027"
+    }
+  },
+  {
+    "date": "2027-03-31",
+    "match": {
+      "home": "広島",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  }
+]

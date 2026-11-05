@@ -1,0 +1,1929 @@
+[
+  {
+    "date": "2027-06-01",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270601"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-01",
+    "match": {
+      "home": "楽天",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270601",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=01-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-01",
+    "match": {
+      "home": "西武",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27060101",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27060101",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270601"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-01",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270601",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270601"
+    }
+  },
+  {
+    "date": "2027-06-01",
+    "match": {
+      "home": "オリックス",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270601",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270601"
+    }
+  },
+  {
+    "date": "2027-06-01",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-02",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270602"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-02",
+    "match": {
+      "home": "楽天",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270602",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=02-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-02",
+    "match": {
+      "home": "西武",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27060201",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27060201",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270602"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-02",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270602",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270602"
+    }
+  },
+  {
+    "date": "2027-06-02",
+    "match": {
+      "home": "オリックス",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270602",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270602"
+    }
+  },
+  {
+    "date": "2027-06-02",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-03",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270603"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-03",
+    "match": {
+      "home": "楽天",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "郡山",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270603",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=03-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-03",
+    "match": {
+      "home": "西武",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27060301",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27060301",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270603"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-03",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270603",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270603"
+    }
+  },
+  {
+    "date": "2027-06-03",
+    "match": {
+      "home": "オリックス",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270603",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270603"
+    }
+  },
+  {
+    "date": "2027-06-03",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-04",
+    "match": {
+      "home": "巨人",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-04",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-04",
+    "match": {
+      "home": "DeNA",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-04",
+    "match": {
+      "home": "中日",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-04",
+    "match": {
+      "home": "阪神",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-04",
+    "match": {
+      "home": "広島",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "match": {
+      "home": "巨人",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "match": {
+      "home": "DeNA",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "match": {
+      "home": "中日",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "match": {
+      "home": "阪神",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "match": {
+      "home": "広島",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "match": {
+      "home": "巨人",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "match": {
+      "home": "DeNA",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "match": {
+      "home": "中日",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "match": {
+      "home": "阪神",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "match": {
+      "home": "広島",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-07",
+    "match": {
+      "home": "DeNA",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-07",
+    "match": {
+      "home": "阪神",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270608"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "match": {
+      "home": "楽天",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270608",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=08-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "match": {
+      "home": "西武",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27060801",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27060801",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270608"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270608",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270608"
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "match": {
+      "home": "オリックス",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270608",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270608"
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270609"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "match": {
+      "home": "楽天",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270609",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=09-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "match": {
+      "home": "西武",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27060901",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27060901",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270609"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270609",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270609"
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "match": {
+      "home": "オリックス",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270609",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270609"
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270610"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "match": {
+      "home": "楽天",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270610",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=10-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "match": {
+      "home": "西武",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27061001",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27061001",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270610"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270610",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270610"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "match": {
+      "home": "オリックス",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270610",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270610"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-11",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270611"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-11",
+    "match": {
+      "home": "楽天",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270611",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=11-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-11",
+    "match": {
+      "home": "西武",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27061101",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27061101",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270611"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-11",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270611",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270611"
+    }
+  },
+  {
+    "date": "2027-06-11",
+    "match": {
+      "home": "オリックス",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270611",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270611"
+    }
+  },
+  {
+    "date": "2027-06-11",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-12",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270612"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-12",
+    "match": {
+      "home": "楽天",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270612",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=12-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-12",
+    "match": {
+      "home": "西武",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27061201",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27061201",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270612"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-12",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270612",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270612"
+    }
+  },
+  {
+    "date": "2027-06-12",
+    "match": {
+      "home": "オリックス",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270612",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270612"
+    }
+  },
+  {
+    "date": "2027-06-12",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-13",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270613"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-13",
+    "match": {
+      "home": "楽天",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270613",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=13-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-13",
+    "match": {
+      "home": "西武",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27061301",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27061301",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270613"
+      ]
+    }
+  },
+  {
+    "date": "2027-06-13",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270613",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270613"
+    }
+  },
+  {
+    "date": "2027-06-13",
+    "match": {
+      "home": "オリックス",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270613",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270613"
+    }
+  },
+  {
+    "date": "2027-06-13",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
+    "date": "2027-06-14",
+    "match": {
+      "home": "楽天",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270614",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=14-06-2027"
+    }
+  },
+  {
+    "date": "2027-06-14",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270614",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270614"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "match": {
+      "home": "巨人",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "match": {
+      "home": "DeNA",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "match": {
+      "home": "中日",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "match": {
+      "home": "阪神",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "match": {
+      "home": "広島",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-16",
+    "match": {
+      "home": "巨人",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-16",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-16",
+    "match": {
+      "home": "DeNA",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-16",
+    "match": {
+      "home": "中日",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-16",
+    "match": {
+      "home": "阪神",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-16",
+    "match": {
+      "home": "広島",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "match": {
+      "home": "巨人",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "match": {
+      "home": "DeNA",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "match": {
+      "home": "中日",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "match": {
+      "home": "阪神",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "match": {
+      "home": "広島",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-18",
+    "match": {
+      "home": "巨人",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-18",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-18",
+    "match": {
+      "home": "DeNA",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-18",
+    "match": {
+      "home": "中日",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-18",
+    "match": {
+      "home": "阪神",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-18",
+    "match": {
+      "home": "広島",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "match": {
+      "home": "巨人",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "match": {
+      "home": "DeNA",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "match": {
+      "home": "中日",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "match": {
+      "home": "阪神",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "match": {
+      "home": "広島",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-20",
+    "match": {
+      "home": "巨人",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-20",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-20",
+    "match": {
+      "home": "DeNA",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-20",
+    "match": {
+      "home": "中日",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-20",
+    "match": {
+      "home": "阪神",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-20",
+    "match": {
+      "home": "広島",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-25",
+    "match": {
+      "home": "巨人",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-25",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-25",
+    "match": {
+      "home": "中日",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-26",
+    "match": {
+      "home": "巨人",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-26",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-26",
+    "match": {
+      "home": "中日",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-27",
+    "match": {
+      "home": "巨人",
+      "visitor": "阪神"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202706",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-27",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-27",
+    "match": {
+      "home": "中日",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://dragons-ticket.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=6&year=2027"
+    }
+  },
+  {
+    "date": "2027-06-29",
+    "match": {
+      "home": "DeNA",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-29",
+    "match": {
+      "home": "阪神",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-29",
+    "match": {
+      "home": "広島",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "match": {
+      "home": "DeNA",
+      "visitor": "巨人"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.baystars.co.jp/",
+      "resale": "https://ticket-resale.baystars.co.jp/purchase/match"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "match": {
+      "home": "阪神",
+      "visitor": "ヤクルト"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "match": {
+      "home": "広島",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.carp.co.jp/ticket"
+    }
+  }
+]

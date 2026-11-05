@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2027-10-02",
+    "match": {
+      "home": "巨人",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202710",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=10&year=2027"
+    }
+  },
+  {
+    "date": "2027-10-02",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=10&year=2027"
+    }
+  },
+  {
+    "date": "2027-10-02",
+    "match": {
+      "home": "阪神",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-10-03",
+    "match": {
+      "home": "巨人",
+      "visitor": "広島"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://www.giants.jp/schedule/first-team/?month=202710",
+      "resale": "https://tradead.tixplus.jp/giants/buy/bidding?month=10&year=2027"
+    }
+  },
+  {
+    "date": "2027-10-03",
+    "match": {
+      "home": "ヤクルト",
+      "visitor": "中日"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.yakult-swallows.co.jp/Calendar.aspx",
+      "resale": "https://tradead.tixplus.jp/swallows/buy/bidding?month=10&year=2027"
+    }
+  },
+  {
+    "date": "2027-10-03",
+    "match": {
+      "home": "阪神",
+      "visitor": "DeNA"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://toraticket.pia.jp/"
+    }
+  }
+]
