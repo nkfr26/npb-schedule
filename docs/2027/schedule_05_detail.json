@@ -44,6 +44,54 @@
     }
   },
   {
+    "date": "2027-05-01",
+    "match": {
+      "home": "西武",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27050101",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27050101",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270501"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-01",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270501",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270501"
+    }
+  },
+  {
+    "date": "2027-05-01",
+    "match": {
+      "home": "オリックス",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270501",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270501"
+    }
+  },
+  {
     "date": "2027-05-02",
     "match": {
       "home": "DeNA",
@@ -88,6 +136,54 @@
     }
   },
   {
+    "date": "2027-05-02",
+    "match": {
+      "home": "西武",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27050201",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27050201",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270502"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-02",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270502",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270502"
+    }
+  },
+  {
+    "date": "2027-05-02",
+    "match": {
+      "home": "オリックス",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270502",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270502"
+    }
+  },
+  {
     "date": "2027-05-03",
     "match": {
       "home": "巨人",
@@ -129,6 +225,53 @@
     },
     "ticket": {
       "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-05-03",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270503"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-03",
+    "match": {
+      "home": "楽天",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270503",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=03-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-03",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
     }
   },
   {
@@ -176,6 +319,53 @@
     }
   },
   {
+    "date": "2027-05-04",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270504"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-04",
+    "match": {
+      "home": "楽天",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270504",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=04-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-04",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
     "date": "2027-05-05",
     "match": {
       "home": "巨人",
@@ -217,6 +407,53 @@
     },
     "ticket": {
       "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-05-05",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270505"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-05",
+    "match": {
+      "home": "楽天",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270505",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=05-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-05",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
     }
   },
   {
@@ -249,6 +486,50 @@
     }
   },
   {
+    "date": "2027-05-07",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270507",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270507"
+    }
+  },
+  {
+    "date": "2027-05-07",
+    "match": {
+      "home": "オリックス",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270507",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270507"
+    }
+  },
+  {
+    "date": "2027-05-07",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
     "date": "2027-05-08",
     "match": {
       "home": "ヤクルト",
@@ -293,6 +574,50 @@
     }
   },
   {
+    "date": "2027-05-08",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270508",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270508"
+    }
+  },
+  {
+    "date": "2027-05-08",
+    "match": {
+      "home": "オリックス",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270508",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270508"
+    }
+  },
+  {
+    "date": "2027-05-08",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
     "date": "2027-05-09",
     "match": {
       "home": "ヤクルト",
@@ -334,6 +659,50 @@
     },
     "ticket": {
       "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-05-09",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270509",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270509"
+    }
+  },
+  {
+    "date": "2027-05-09",
+    "match": {
+      "home": "オリックス",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270509",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270509"
+    }
+  },
+  {
+    "date": "2027-05-09",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
     }
   },
   {
@@ -380,6 +749,57 @@
     }
   },
   {
+    "date": "2027-05-11",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270511"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-11",
+    "match": {
+      "home": "楽天",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270511",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=11-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-11",
+    "match": {
+      "home": "西武",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "県営大宮",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27051101",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27051101",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270511"
+      ]
+    }
+  },
+  {
     "date": "2027-05-12",
     "match": {
       "home": "阪神",
@@ -405,6 +825,57 @@
     },
     "ticket": {
       "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-05-12",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270512"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-12",
+    "match": {
+      "home": "楽天",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270512",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=12-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-12",
+    "match": {
+      "home": "西武",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27051201",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27051201",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270512"
+      ]
     }
   },
   {
@@ -451,6 +922,57 @@
     }
   },
   {
+    "date": "2027-05-13",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270513"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-13",
+    "match": {
+      "home": "楽天",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270513",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=13-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-13",
+    "match": {
+      "home": "西武",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27051301",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27051301",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270513"
+      ]
+    }
+  },
+  {
     "date": "2027-05-14",
     "match": {
       "home": "巨人",
@@ -492,6 +1014,36 @@
     },
     "ticket": {
       "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-05-14",
+    "match": {
+      "home": "楽天",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270514",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=14-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-14",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270514",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270514"
     }
   },
   {
@@ -539,6 +1091,50 @@
     }
   },
   {
+    "date": "2027-05-15",
+    "match": {
+      "home": "楽天",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270515",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=15-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-15",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270515",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270515"
+    }
+  },
+  {
+    "date": "2027-05-15",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
     "date": "2027-05-16",
     "match": {
       "home": "巨人",
@@ -580,6 +1176,50 @@
     },
     "ticket": {
       "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-05-16",
+    "match": {
+      "home": "楽天",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270516",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=16-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-16",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270516",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270516"
+    }
+  },
+  {
+    "date": "2027-05-16",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
     }
   },
   {
@@ -627,6 +1267,54 @@
     }
   },
   {
+    "date": "2027-05-18",
+    "match": {
+      "home": "西武",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "前橋",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27051801",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27051801",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270518"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-18",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270518",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270518"
+    }
+  },
+  {
+    "date": "2027-05-18",
+    "match": {
+      "home": "オリックス",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270518",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270518"
+    }
+  },
+  {
     "date": "2027-05-19",
     "match": {
       "home": "DeNA",
@@ -671,6 +1359,54 @@
     }
   },
   {
+    "date": "2027-05-19",
+    "match": {
+      "home": "西武",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27051901",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27051901",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270519"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-19",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270519",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270519"
+    }
+  },
+  {
+    "date": "2027-05-19",
+    "match": {
+      "home": "オリックス",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "ほっと神戸",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270519",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270519"
+    }
+  },
+  {
     "date": "2027-05-20",
     "match": {
       "home": "中日",
@@ -686,6 +1422,36 @@
     }
   },
   {
+    "date": "2027-05-20",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270520",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270520"
+    }
+  },
+  {
+    "date": "2027-05-20",
+    "match": {
+      "home": "オリックス",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "ほっと神戸",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270520",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270520"
+    }
+  },
+  {
     "date": "2027-05-21",
     "match": {
       "home": "巨人",
@@ -727,6 +1493,39 @@
     },
     "ticket": {
       "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-05-21",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270521"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-21",
+    "match": {
+      "home": "楽天",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270521",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=21-05-2027"
     }
   },
   {
@@ -774,6 +1573,53 @@
     }
   },
   {
+    "date": "2027-05-22",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270522"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-22",
+    "match": {
+      "home": "楽天",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270522",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=22-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-22",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
     "date": "2027-05-23",
     "match": {
       "home": "巨人",
@@ -815,6 +1661,53 @@
     },
     "ticket": {
       "primary": "https://toraticket.pia.jp/"
+    }
+  },
+  {
+    "date": "2027-05-23",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270523"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-23",
+    "match": {
+      "home": "楽天",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270523",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=23-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-23",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
     }
   },
   {
@@ -863,6 +1756,50 @@
     }
   },
   {
+    "date": "2027-05-25",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270525",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270525"
+    }
+  },
+  {
+    "date": "2027-05-25",
+    "match": {
+      "home": "オリックス",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270525",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270525"
+    }
+  },
+  {
+    "date": "2027-05-25",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
+    }
+  },
+  {
     "date": "2027-05-26",
     "match": {
       "home": "ヤクルト",
@@ -890,6 +1827,50 @@
     "ticket": {
       "primary": "https://dragons-ticket.jp/Calendar.aspx",
       "resale": "https://tradead.tixplus.jp/dragons/buy/bidding?month=5&year=2027"
+    }
+  },
+  {
+    "date": "2027-05-26",
+    "match": {
+      "home": "ロッテ",
+      "visitor": "西武"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://m-ticket.marines.co.jp/ticket/20270526",
+      "resale": "https://www.ticket.co.jp/sys/d/20023.htm?st=20270526"
+    }
+  },
+  {
+    "date": "2027-05-26",
+    "match": {
+      "home": "オリックス",
+      "visitor": "楽天"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://buffaloes.cnplayguide.com/ticket/20270526",
+      "resale": "https://www.ticket.co.jp/sys/d/20025.htm?st=20270526"
+    }
+  },
+  {
+    "date": "2027-05-26",
+    "match": {
+      "home": "ソフトバンク",
+      "visitor": "日本ハム"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.softbankhawks.co.jp/game/select"
     }
   },
   {
@@ -967,6 +1948,57 @@
     }
   },
   {
+    "date": "2027-05-28",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270528"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-28",
+    "match": {
+      "home": "楽天",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270528",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=28-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-28",
+    "match": {
+      "home": "西武",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27052801",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27052801",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270528"
+      ]
+    }
+  },
+  {
     "date": "2027-05-29",
     "match": {
       "home": "DeNA",
@@ -1010,6 +2042,57 @@
     }
   },
   {
+    "date": "2027-05-29",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270529"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-29",
+    "match": {
+      "home": "楽天",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270529",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=29-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-29",
+    "match": {
+      "home": "西武",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27052901",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27052901",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270529"
+      ]
+    }
+  },
+  {
     "date": "2027-05-30",
     "match": {
       "home": "DeNA",
@@ -1050,6 +2133,57 @@
     },
     "ticket": {
       "primary": "https://www.carp.co.jp/ticket"
+    }
+  },
+  {
+    "date": "2027-05-30",
+    "match": {
+      "home": "日本ハム",
+      "visitor": "ロッテ"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.fighters.co.jp/event/list/self/1",
+      "resale": [
+        "https://ticket.fighters.co.jp/event/list/resale/1",
+        "https://www.ticket.co.jp/sys/d/20026.htm?st=20270530"
+      ]
+    }
+  },
+  {
+    "date": "2027-05-30",
+    "match": {
+      "home": "楽天",
+      "visitor": "ソフトバンク"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://eagles.tstar.jp/seat270530",
+      "resale": "https://nft.rakuten.co.jp/marketplace/?type=ticket&sort=last_updated_date&limit=12&ticketlimit=6&provider=eagles&date=30-05-2027"
+    }
+  },
+  {
+    "date": "2027-05-30",
+    "match": {
+      "home": "西武",
+      "visitor": "オリックス"
+    },
+    "info": {
+      "stadium": "",
+      "time": ""
+    },
+    "ticket": {
+      "primary": "https://ticket.seibulions.jp/event/venue/27053001",
+      "resale": [
+        "https://ticket.seibulions.jp/resale/venue/27053001",
+        "https://www.ticket.co.jp/sys/d/20022.htm?st=20270530"
+      ]
     }
   }
 ]
